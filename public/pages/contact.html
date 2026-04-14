@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact ABC Montessori Centers">
+    <title>Contact - ABC Montessori Centers</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="/"><img src="/images/logo.jpeg" alt="ABC Montessori Centers Logo" class="logo"></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="/pages/about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/about.html#our-story">Our Story</a></li>
+                        <li><a href="/pages/about.html#philosophy">Montessori Philosophy</a></li>
+                        <li><a href="/pages/about.html#why-choose-us">Why Choose Us</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="/pages/programs.html" class="nav-link">Programs <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/programs.html#infant">Infant Program</a></li>
+                        <li><a href="/pages/programs.html#toddler">Toddler Program</a></li>
+                        <li><a href="/pages/programs.html#primary">Primary Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="/pages/locations.html" class="nav-link">Locations</a></li>
+                <li><a href="/pages/gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="/pages/enrollment.html" class="nav-link">Enrollment</a></li>
+                <li><a href="/pages/contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="/pages/contact.html" class="btn btn-contact">
+                    <i class="fas fa-envelope"></i>
+                    <span class="btn-contact-text">Contact Us</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <img src="/images/sisis.jpeg" alt="Contact Us" class="page-header-bg" style="object-position: center top;">
+        <div class="hero-overlay"></div>
+        <div class="page-header-content">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section">
+        <div class="form-container">
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="contactName">Name *</label>
+                    <input type="text" id="contactName" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email *</label>
+                    <input type="email" id="contactEmail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactPhone">Phone</label>
+                    <input type="tel" id="contactPhone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactMessage">Message *</label>
+                    <textarea id="contactMessage" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+        </div>
+
+        <!-- Newsletter Signup -->
+        <div class="form-container mt-3">
+            <h3 class="text-center text-red">Subscribe to Our Newsletter</h3>
+            <p class="text-center">Stay updated with news, events, and educational tips</p>
+            <form id="newsletterForm">
+                <div class="form-group">
+                    <label for="newsletterEmail">Email Address *</label>
+                    <input type="email" id="newsletterEmail" name="email" required>
+                </div>
+                <button type="submit" class="btn btn-secondary" style="width: 100%;">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Info Section -->
+    <section class="section bg-light">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="contact-info-grid">
+            <div class="contact-info-card">
+                <i class="fas fa-phone" style="font-size: 2.5rem; color: var(--primary-red);"></i>
+                <h3>Phone</h3>
+                <p>+1 (541) 891-3335</p>
+                <a href="tel:+15418913335" class="btn btn-outline mt-2">Call Us</a>
+            </div>
+            <div class="contact-info-card">
+                <i class="fas fa-envelope" style="font-size: 2.5rem; color: var(--primary-red);"></i>
+                <h3>Email</h3>
+                <p>abcmontessoricenters@gmail.com</p>
+                <a href="mailto:abcmontessoricenters@gmail.com" class="btn btn-outline mt-2">Email Us</a>
+            </div>
+            <div class="contact-info-card">
+                <i class="fab fa-whatsapp" style="font-size: 2.5rem; color: var(--primary-red);"></i>
+                <h3>WhatsApp</h3>
+                <p>Chat with us directly</p>
+                <a href="https://wa.me/+15418913335" target="_blank" class="btn btn-outline mt-2">Message Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ABC Montessori Centers</h3>
+                <p>Providing quality Montessori education and nurturing curious minds since our founding.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/16U1dnHGXH/?mibextid=wwXIfr" target="_blank" class="social-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/abcmontessoricenters?igsh=MTdrY2x0NGU2MWIzYQ==" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/+15418913335" target="_blank" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="/pages/about.html">About Us</a></p>
+                <p><a href="/pages/programs.html">Programs</a></p>
+                <p><a href="/pages/locations.html">Locations</a></p>
+                <p><a href="/pages/enrollment.html">Enrollment</a></p>
+                <p><a href="/pages/contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-phone"></i> +1 (541) 891-3335</p>
+                <p><i class="fas fa-envelope"></i> abcmontessoricenters@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Location information coming soon</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+                <p>Saturday - Sunday: Closed</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 ABC Montessori Centers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

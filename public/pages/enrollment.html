@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enroll at ABC Montessori Centers">
+    <title>Enrollment - ABC Montessori Centers</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo-container">
+                <a href="/"><img src="/images/logo.jpeg" alt="ABC Montessori Centers Logo" class="logo"></a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="nav-link">Home</a></li>
+                <li class="dropdown">
+                    <a href="/pages/about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/about.html#our-story">Our Story</a></li>
+                        <li><a href="/pages/about.html#philosophy">Montessori Philosophy</a></li>
+                        <li><a href="/pages/about.html#why-choose-us">Why Choose Us</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="/pages/programs.html" class="nav-link">Programs <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="/pages/programs.html#infant">Infant Program</a></li>
+                        <li><a href="/pages/programs.html#toddler">Toddler Program</a></li>
+                        <li><a href="/pages/programs.html#primary">Primary Program</a></li>
+                    </ul>
+                </li>
+                <li><a href="/pages/locations.html" class="nav-link">Locations</a></li>
+                <li><a href="/pages/gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="/pages/enrollment.html" class="nav-link active">Enrollment</a></li>
+                <li><a href="/pages/contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="/pages/contact.html" class="btn btn-contact">
+                    <i class="fas fa-envelope"></i>
+                    <span class="btn-contact-text">Contact Us</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <img src="/images/program3.jpg" alt="Enrollment" class="page-header-bg">
+        <div class="hero-overlay"></div>
+        <div class="page-header-content">
+            <h1>Enrollment Inquiry</h1>
+            <p>Begin your child's Montessori journey with us</p>
+        </div>
+    </section>
+
+    <!-- Enrollment Form Section -->
+    <section class="section">
+        <div class="form-container">
+            <form id="enrollmentForm">
+                <div class="form-group">
+                    <label for="parentName">Parent/Guardian Name *</label>
+                    <input type="text" id="parentName" name="parentName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="childName">Child's Name *</label>
+                    <input type="text" id="childName" name="childName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="childAge">Child's Age *</label>
+                    <select id="childAge" name="childAge" required>
+                        <option value="">Select Age</option>
+                        <option value="6weeks-18months">6 weeks - 18 months</option>
+                        <option value="18months-3years">18 months - 3 years</option>
+                        <option value="3-6years">3 - 6 years</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="program">Program Interest *</label>
+                    <select id="program" name="program" required>
+                        <option value="">Select Program</option>
+                        <option value="infant">Infant Program</option>
+                        <option value="toddler">Toddler Program</option>
+                        <option value="primary">Primary Program</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Preferred Location *</label>
+                    <select id="location" name="location" required>
+                        <option value="">Select Location</option>
+                        <option value="main">Main Campus</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Additional Comments</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Enrollment Info Section -->
+    <section class="section bg-light">
+        <div class="section-title">
+            <h2>Enrollment Process</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div class="enrollment-step">
+                <h3><span style="color: var(--primary-red);">Step 1:</span> Submit Inquiry</h3>
+                <p>Fill out the enrollment inquiry form above to express your interest in our programs.</p>
+            </div>
+            <div class="enrollment-step">
+                <h3><span style="color: var(--primary-red);">Step 2:</span> Schedule a Tour</h3>
+                <p>We'll contact you to schedule a visit to our campus and meet our educators.</p>
+            </div>
+            <div class="enrollment-step">
+                <h3><span style="color: var(--primary-red);">Step 3:</span> Complete Application</h3>
+                <p>Submit the formal enrollment application along with required documents.</p>
+            </div>
+            <div class="enrollment-step">
+                <h3><span style="color: var(--primary-red);">Step 4:</span> Begin the Journey</h3>
+                <p>Once approved, your child can begin their Montessori education with us!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ABC Montessori Centers</h3>
+                <p>Providing quality Montessori education and nurturing curious minds since our founding.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/16U1dnHGXH/?mibextid=wwXIfr" target="_blank" class="social-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/abcmontessoricenters?igsh=MTdrY2x0NGU2MWIzYQ==" target="_blank" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/+15418913335" target="_blank" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="/pages/about.html">About Us</a></p>
+                <p><a href="/pages/programs.html">Programs</a></p>
+                <p><a href="/pages/locations.html">Locations</a></p>
+                <p><a href="/pages/enrollment.html">Enrollment</a></p>
+                <p><a href="/pages/contact.html">Contact</a></p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-phone"></i> +1 (541) 891-3335</p>
+                <p><i class="fas fa-envelope"></i> abcmontessoricenters@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Location information coming soon</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Hours</h3>
+                <p>Monday - Friday: 7:00 AM - 6:00 PM</p>
+                <p>Saturday - Sunday: Closed</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 ABC Montessori Centers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>
